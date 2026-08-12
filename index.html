@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Thiruvannamalai</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f1e8;
+            color: #333;
+        }
+
+        /* Navigation */
+        nav {
+            height: 70px;
+            background: rgba(0, 0, 0, 0.75);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 60px;
+            position: absolute;
+            width: 100%;
+            top: 0;
+            z-index: 10;
+        }
+
+        .logo {
+            color: white;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #ffcc66;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav ul li a:hover {
+            color: #ffcc66;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background:
+                linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.55)),
+                url("https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1600&q=80");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 60px;
+            margin-bottom: 15px;
+        }
+
+        .hero-content h1 span {
+            color: #ffcc66;
+        }
+
+        .hero-content p {
+            font-size: 20px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 30px;
+            background: #d97706;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 17px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #ffb52e;
+            color: #222;
+            transform: scale(1.05);
+        }
+
+        /* Places Section */
+        .places {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .places h2 {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .places > p {
+            color: #666;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card .icon {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #8b4513;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.5;
+        }
+
+        /* Footer */
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Mobile */
+        @media(max-width: 700px) {
+
+            nav {
+                padding: 0 20px;
+            }
+
+            nav ul {
+                gap: 10px;
+            }
+
+            nav ul li a {
+                font-size: 12px;
+            }
+
+            .hero-content h1 {
+                font-size: 40px;
+            }
+
+            .hero-content p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">Thiru<span>vannamalai</span></div>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#places">Places</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- Hero / Front Page -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Explore <span>Thiruvannamalai</span></h1>
+
+            <p>
+                Discover the spiritual beauty, ancient temples,
+                peaceful hills and wonderful places of
+                Thiruvannamalai.
+            </p>
+
+            <a href="#places" class="btn">
+                Explore Places
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Visiting Places -->
+    <section class="places" id="places">
+
+        <h2>Popular Places to Visit</h2>
+
+        <p>
+            Experience the culture, spirituality and natural beauty
+            of Thiruvannamalai.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icon">🛕</div>
+                <h3>Arunachaleswarar Temple</h3>
+                <p>
+                    One of the famous Shiva temples,
+                    known for its beautiful architecture
+                    and spiritual importance.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">⛰️</div>
+                <h3>Arunachala Hill</h3>
+                <p>
+                    A sacred hill that attracts visitors
+                    and pilgrims throughout the year.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🚶</div>
+                <h3>Girivalam</h3>
+                <p>
+                    A peaceful spiritual walk around
+                    the Arunachala Hill.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🌊</div>
+                <h3>Sathanur Dam</h3>
+                <p>
+                    A beautiful destination surrounded
+                    by nature and peaceful scenery.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Explore Thiruvannamalai | Discover • Experience • Remember</p>
+    </footer>
+
+</body>
+</html>
